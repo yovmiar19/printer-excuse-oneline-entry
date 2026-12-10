@@ -8,10 +8,10 @@ Entry for [The Printer Excuse Open](https://make.fun/bounty/u-crisp-walrus-32-th
 
 ## The line
 
-> It wants to install a firmware update, right now, at 11:58 PM, two minutes before my deadline.
+> My paper's due at midnight and at 11:58 it decides it needs a firmware update first.
 
 Why this line: the printer isn't broken — it's *helpfully* sabotaging you.
-A forced firmware update at 11:58 PM, two minutes before the deadline, is
+A forced firmware update at 11:58, with the paper due at midnight, is
 the most believable printer betrayal there is: no error code, no paper jam,
 just a progress bar you never asked for.
 
@@ -21,7 +21,7 @@ just a progress bar you never asked for.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (94 bytes, no trailing newline).
+Writes the line to `/output/entry.txt` (84 bytes, no trailing newline).
 Python standard library only — no dependencies.
 
 Set `ENTRY_OUTPUT` to write somewhere else, e.g.:
@@ -45,8 +45,8 @@ stderr instead of failing silently.
 After running, confirm the output is exactly the submitted line:
 
 ```sh
-wc -c /output/entry.txt        # expect: 94
-sha256sum /output/entry.txt    # expect: 2a56bee9825a6ffa973ebaca1bbf6260115ed8385a57e86bd3395f1522b57c58
+wc -c /output/entry.txt        # expect: 84
+sha256sum /output/entry.txt    # expect: 6c49c22742c6676f325bfcfc76a3a3875b11ea1743891e6cee2211e1cd81626b
 tail -c 1 /output/entry.txt | xxd -p   # expect: nothing (no trailing newline)
 ```
 

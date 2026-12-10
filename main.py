@@ -9,7 +9,7 @@ Python standard library only.
 import os
 import sys
 
-ENTRY = "It wants to install a firmware update, right now, at 11:58 PM, two minutes before my deadline."
+ENTRY = "My paper's due at midnight and at 11:58 it decides it needs a firmware update first."
 
 # The bounty judges the entry as a single line; these guards make sure a
 # typo in ENTRY can never silently ship a broken file.
